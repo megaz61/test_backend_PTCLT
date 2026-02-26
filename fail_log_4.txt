@@ -1,0 +1,204 @@
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true i… 0.01s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the applica… 0.50s  
+
+   FAIL  Tests\Feature\SupplierCrudTest
+  ⨯ it can fetch all suppliers
+  ⨯ it creates a new supplier
+  ⨯ it prevents creating supplier with duplicate name
+  ⨯ it creates a new layup for a supplier
+  ⨯ it prevents duplicate layup names per supplier
+  ⨯ it adds a layer correctly with validations
+
+   FAIL  Tests\Feature\SupplierImportExportTest
+  ⨯ it exports a supplier with nested layups and layers
+  ⨯ it successfully imports a new supplier without conflicts
+  ⨯ it rejects import when strategy is reject and layup conflicts
+  ⨯ it correctly applies overwrite strategy on conflicted layer dimensions
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to a member function make() on null
+
+  at vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+    173▕         $this->output = $output instanceof OutputStyle ? $output : $this->laravel->make(
+    174▕             OutputStyle::class, ['input' => $input, 'output' => $output]
+    175▕         );
+    176▕ 
+  ➜ 177▕         $this->components = $this->laravel->make(Factory::class, ['output' => $this->output]);
+    178▕ 
+    179▕         $this->configurePrompts($input);
+    180▕ 
+    181▕         try {
+
+  1   vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+  2   vendor\symfony\console\Application.php:1079
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to a member function make() on null
+
+  at vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+    173▕         $this->output = $output instanceof OutputStyle ? $output : $this->laravel->make(
+    174▕             OutputStyle::class, ['input' => $input, 'output' => $output]
+    175▕         );
+    176▕ 
+  ➜ 177▕         $this->components = $this->laravel->make(Factory::class, ['output' => $this->output]);
+    178▕ 
+    179▕         $this->configurePrompts($input);
+    180▕ 
+    181▕         try {
+
+  1   vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+  2   vendor\symfony\console\Application.php:1079
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to a member function make() on null
+
+  at vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+    173▕         $this->output = $output instanceof OutputStyle ? $output : $this->laravel->make(
+    174▕             OutputStyle::class, ['input' => $input, 'output' => $output]
+    175▕         );
+    176▕ 
+  ➜ 177▕         $this->components = $this->laravel->make(Factory::class, ['output' => $this->output]);
+    178▕ 
+    179▕         $this->configurePrompts($input);
+    180▕ 
+    181▕         try {
+
+  1   vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+  2   vendor\symfony\console\Application.php:1079
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to a member function make() on null
+
+  at vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+    173▕         $this->output = $output instanceof OutputStyle ? $output : $this->laravel->make(
+    174▕             OutputStyle::class, ['input' => $input, 'output' => $output]
+    175▕         );
+    176▕ 
+  ➜ 177▕         $this->components = $this->laravel->make(Factory::class, ['output' => $this->output]);
+    178▕ 
+    179▕         $this->configurePrompts($input);
+    180▕ 
+    181▕         try {
+
+  1   vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+  2   vendor\symfony\console\Application.php:1079
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to a member function make() on null
+
+  at vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+    173▕         $this->output = $output instanceof OutputStyle ? $output : $this->laravel->make(
+    174▕             OutputStyle::class, ['input' => $input, 'output' => $output]
+    175▕         );
+    176▕ 
+  ➜ 177▕         $this->components = $this->laravel->make(Factory::class, ['output' => $this->output]);
+    178▕ 
+    179▕         $this->configurePrompts($input);
+    180▕ 
+    181▕         try {
+
+  1   vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+  2   vendor\symfony\console\Application.php:1079
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to a member function make() on null
+
+  at vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+    173▕         $this->output = $output instanceof OutputStyle ? $output : $this->laravel->make(
+    174▕             OutputStyle::class, ['input' => $input, 'output' => $output]
+    175▕         );
+    176▕ 
+  ➜ 177▕         $this->components = $this->laravel->make(Factory::class, ['output' => $this->output]);
+    178▕ 
+    179▕         $this->configurePrompts($input);
+    180▕ 
+    181▕         try {
+
+  1   vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+  2   vendor\symfony\console\Application.php:1079
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to a member function make() on null
+
+  at vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+    173▕         $this->output = $output instanceof OutputStyle ? $output : $this->laravel->make(
+    174▕             OutputStyle::class, ['input' => $input, 'output' => $output]
+    175▕         );
+    176▕ 
+  ➜ 177▕         $this->components = $this->laravel->make(Factory::class, ['output' => $this->output]);
+    178▕ 
+    179▕         $this->configurePrompts($input);
+    180▕ 
+    181▕         try {
+
+  1   vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+  2   vendor\symfony\console\Application.php:1079
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to a member function make() on null
+
+  at vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+    173▕         $this->output = $output instanceof OutputStyle ? $output : $this->laravel->make(
+    174▕             OutputStyle::class, ['input' => $input, 'output' => $output]
+    175▕         );
+    176▕ 
+  ➜ 177▕         $this->components = $this->laravel->make(Factory::class, ['output' => $this->output]);
+    178▕ 
+    179▕         $this->configurePrompts($input);
+    180▕ 
+    181▕         try {
+
+  1   vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+  2   vendor\symfony\console\Application.php:1079
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to a member function make() on null
+
+  at vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+    173▕         $this->output = $output instanceof OutputStyle ? $output : $this->laravel->make(
+    174▕             OutputStyle::class, ['input' => $input, 'output' => $output]
+    175▕         );
+    176▕ 
+  ➜ 177▕         $this->components = $this->laravel->make(Factory::class, ['output' => $this->output]);
+    178▕ 
+    179▕         $this->configurePrompts($input);
+    180▕ 
+    181▕         try {
+
+  1   vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+  2   vendor\symfony\console\Application.php:1079
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to a member function make() on null
+
+  at vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+    173▕         $this->output = $output instanceof OutputStyle ? $output : $this->laravel->make(
+    174▕             OutputStyle::class, ['input' => $input, 'output' => $output]
+    175▕         );
+    176▕ 
+  ➜ 177▕         $this->components = $this->laravel->make(Factory::class, ['output' => $this->output]);
+    178▕ 
+    179▕         $this->configurePrompts($input);
+    180▕ 
+    181▕         try {
+
+  1   vendor\laravel\framework\src\Illuminate\Console\Command.php:177
+  2   vendor\symfony\console\Application.php:1079
+
+
+  Tests:    10 failed, 2 passed (2 assertions)
+  Duration: 1.62s
+

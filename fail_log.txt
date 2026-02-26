@@ -1,0 +1,197 @@
+
+   FAIL  Tests\Feature\SupplierCrudTest
+  ⨯ it can fetc… 0.08s  
+  ⨯ it creates a new supplier
+  ⨯ it prevents creating supplier with duplicate name
+  ⨯ it creates a new layup for a supplier
+  ⨯ it prevents duplicate layup names per supplier
+  ⨯ it adds a layer correctly with validations
+
+   FAIL  Tests\Feature\SupplierImportExportTest
+  ⨯ it exports a supplier with nested layups and layers
+  ⨯ it successfully imports a new supplier without conflicts
+  ⨯ it rejects import when strategy is reject and layup conflicts
+  ⨯ it correctly applies overwrite strategy on conflicted layer dimensions
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierCrudTest > it can fetch all suppliers  InvalidArgumentException   
+  Unknown format "company"
+
+  at vendor\fakerphp\faker\src\Faker\Generator.php:743
+    739▕                 return $this->formatters[$format];
+    740▕             }
+    741▕         }
+    742▕ 
+  ➜ 743▕         throw new \InvalidArgumentException(sprintf('Unknown format "%s"', $format));
+    744▕     }
+    745▕ 
+    746▕     /**
+    747▕      * Replaces tokens ('{{ tokenName }}') with the result from the token method call
+
+  1   vendor\fakerphp\faker\src\Faker\Generator.php:743
+  2   vendor\fakerphp\faker\src\Faker\Generator.php:708
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to undefined method Tests\Feature\SupplierCrudTest::postJson(). Did you forget to use the [pest()->extend()] function? Read more at: https://pestphp.com/docs/configuring-tests
+
+  at tests\Feature\SupplierCrudTest.php:14
+     10▕     $response->assertStatus(200)->assertJsonCount(3);
+     11▕ });
+     12▕ 
+     13▕ test('it creates a new supplier', function () {
+  ➜  14▕     $response = $this->postJson('/api/suppliers', ['name' => 'Acme Wood']);
+     15▕     $response->assertStatus(201)->assertJsonPath('name', 'Acme Wood');
+     16▕     $this->assertDatabaseHas('suppliers', ['name' => 'Acme Wood']);
+     17▕ });
+     18▕
+
+  1   tests\Feature\SupplierCrudTest.php:14
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierCrudTest > it prevents creating supplier with duplicate name  InvalidArgumentException   
+  Unknown format "company"
+
+  at vendor\fakerphp\faker\src\Faker\Generator.php:743
+    739▕                 return $this->formatters[$format];
+    740▕             }
+    741▕         }
+    742▕ 
+  ➜ 743▕         throw new \InvalidArgumentException(sprintf('Unknown format "%s"', $format));
+    744▕     }
+    745▕ 
+    746▕     /**
+    747▕      * Replaces tokens ('{{ tokenName }}') with the result from the token method call
+
+  1   vendor\fakerphp\faker\src\Faker\Generator.php:743
+  2   vendor\fakerphp\faker\src\Faker\Generator.php:708
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierCrudTest > it creates a new layup for a supplier  InvalidArgumentException   
+  Unknown format "company"
+
+  at vendor\fakerphp\faker\src\Faker\Generator.php:743
+    739▕                 return $this->formatters[$format];
+    740▕             }
+    741▕         }
+    742▕ 
+  ➜ 743▕         throw new \InvalidArgumentException(sprintf('Unknown format "%s"', $format));
+    744▕     }
+    745▕ 
+    746▕     /**
+    747▕      * Replaces tokens ('{{ tokenName }}') with the result from the token method call
+
+  1   vendor\fakerphp\faker\src\Faker\Generator.php:743
+  2   vendor\fakerphp\faker\src\Faker\Generator.php:708
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierCrudTest > it prevents duplicate layup names per supplier  InvalidArgumentException   
+  Unknown format "company"
+
+  at vendor\fakerphp\faker\src\Faker\Generator.php:743
+    739▕                 return $this->formatters[$format];
+    740▕             }
+    741▕         }
+    742▕ 
+  ➜ 743▕         throw new \InvalidArgumentException(sprintf('Unknown format "%s"', $format));
+    744▕     }
+    745▕ 
+    746▕     /**
+    747▕      * Replaces tokens ('{{ tokenName }}') with the result from the token method call
+
+  1   vendor\fakerphp\faker\src\Faker\Generator.php:743
+  2   vendor\fakerphp\faker\src\Faker\Generator.php:708
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierCrudTest > it adds a layer correctly with validations  InvalidArgumentException   
+  Unknown format "company"
+
+  at vendor\fakerphp\faker\src\Faker\Generator.php:743
+    739▕                 return $this->formatters[$format];
+    740▕             }
+    741▕         }
+    742▕ 
+  ➜ 743▕         throw new \InvalidArgumentException(sprintf('Unknown format "%s"', $format));
+    744▕     }
+    745▕ 
+    746▕     /**
+    747▕      * Replaces tokens ('{{ tokenName }}') with the result from the token method call
+
+  1   vendor\fakerphp\faker\src\Faker\Generator.php:743
+  2   vendor\fakerphp\faker\src\Faker\Generator.php:708
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierImportExportTest > it exports a supplier with nested layups and layers  InvalidArgumentException   
+  Unknown format "company"
+
+  at vendor\fakerphp\faker\src\Faker\Generator.php:743
+    739▕                 return $this->formatters[$format];
+    740▕             }
+    741▕         }
+    742▕ 
+  ➜ 743▕         throw new \InvalidArgumentException(sprintf('Unknown format "%s"', $format));
+    744▕     }
+    745▕ 
+    746▕     /**
+    747▕      * Replaces tokens ('{{ tokenName }}') with the result from the token method call
+
+  1   vendor\fakerphp\faker\src\Faker\Generator.php:743
+  2   vendor\fakerphp\faker\src\Faker\Generator.php:708
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierImportExportTest > it successfully imports a new supplier without conflicts  InvalidArgumentException   
+  Unknown format "company"
+
+  at vendor\fakerphp\faker\src\Faker\Generator.php:743
+    739▕                 return $this->formatters[$format];
+    740▕             }
+    741▕         }
+    742▕ 
+  ➜ 743▕         throw new \InvalidArgumentException(sprintf('Unknown format "%s"', $format));
+    744▕     }
+    745▕ 
+    746▕     /**
+    747▕      * Replaces tokens ('{{ tokenName }}') with the result from the token method call
+
+  1   vendor\fakerphp\faker\src\Faker\Generator.php:743
+  2   vendor\fakerphp\faker\src\Faker\Generator.php:708
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierImportExportTest > it rejects import when strategy is reject and layup conflicts  InvalidArgumentException   
+  Unknown format "company"
+
+  at vendor\fakerphp\faker\src\Faker\Generator.php:743
+    739▕                 return $this->formatters[$format];
+    740▕             }
+    741▕         }
+    742▕ 
+  ➜ 743▕         throw new \InvalidArgumentException(sprintf('Unknown format "%s"', $format));
+    744▕     }
+    745▕ 
+    746▕     /**
+    747▕      * Replaces tokens ('{{ tokenName }}') with the result from the token method call
+
+  1   vendor\fakerphp\faker\src\Faker\Generator.php:743
+  2   vendor\fakerphp\faker\src\Faker\Generator.php:708
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierImportExportTest > it correctly applies overwrite strategy on conflicted layer dimensions  InvalidArgumentException   
+  Unknown format "company"
+
+  at vendor\fakerphp\faker\src\Faker\Generator.php:743
+    739▕                 return $this->formatters[$format];
+    740▕             }
+    741▕         }
+    742▕ 
+  ➜ 743▕         throw new \InvalidArgumentException(sprintf('Unknown format "%s"', $format));
+    744▕     }
+    745▕ 
+    746▕     /**
+    747▕      * Replaces tokens ('{{ tokenName }}') with the result from the token method call
+
+  1   vendor\fakerphp\faker\src\Faker\Generator.php:743
+  2   vendor\fakerphp\faker\src\Faker\Generator.php:708
+
+
+  Tests:    10 failed (0 assertions)
+  Duration: 0.55s
+

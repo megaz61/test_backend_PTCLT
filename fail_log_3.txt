@@ -1,0 +1,203 @@
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true i… 0.01s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the applica… 0.45s  
+
+   FAIL  Tests\Feature\SupplierCrudTest
+  ⨯ it can fetc… 0.04s  
+  ⨯ it creates a new supplier
+  ⨯ it prevents creating supplier with duplicate name
+  ⨯ it creates a new layup for a supplier
+  ⨯ it prevents duplicate layup names per supplier
+  ⨯ it adds a layer correctly with validations
+
+   FAIL  Tests\Feature\SupplierImportExportTest
+  ⨯ it exports a supplier with nested layups and layers
+  ⨯ it successfully imports a new supplier without conflicts
+  ⨯ it rejects import when strategy is reject and layup conflicts
+  ⨯ it correctly applies overwrite strategy on conflicted layer dimensions
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierCrudTest > it can fetch all suppliers  BindingResolutionException   
+  Target class [config] does not exist.
+
+  at vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+    955▕             }
+    956▕         }
+    957▕ 
+    958▕         try {
+  ➜ 959▕             $reflector = new ReflectionClass($concrete);
+    960▕         } catch (ReflectionException $e) {
+    961▕             throw new BindingResolutionException("Target class [$concrete] does not exist.", 0, $e);
+    962▕         }
+    963▕
+
+  1   vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+  2   vendor\laravel\framework\src\Illuminate\Container\Container.php:832
+
+  ────────────────────  
+   FAILED  Te…  Error   
+  Call to undefined method Tests\Feature\SupplierCrudTest::postJson(). Did you forget to use the [pest()->extend()] function? Read more at: https://pestphp.com/docs/configuring-tests
+
+  at tests\Feature\SupplierCrudTest.php:17
+     13▕     $response->assertStatus(200)->assertJsonCount(3);
+     14▕ });
+     15▕ 
+     16▕ test('it creates a new supplier', function () {
+  ➜  17▕     $response = $this->postJson('/api/suppliers', ['name' => 'Acme Wood']);
+     18▕     $response->assertStatus(201)->assertJsonPath('name', 'Acme Wood');
+     19▕     $this->assertDatabaseHas('suppliers', ['name' => 'Acme Wood']);
+     20▕ });
+     21▕
+
+  1   tests\Feature\SupplierCrudTest.php:17
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierCrudTest > it prevents creating supplier with duplicate name  BindingResolutionException   
+  Target class [config] does not exist.
+
+  at vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+    955▕             }
+    956▕         }
+    957▕ 
+    958▕         try {
+  ➜ 959▕             $reflector = new ReflectionClass($concrete);
+    960▕         } catch (ReflectionException $e) {
+    961▕             throw new BindingResolutionException("Target class [$concrete] does not exist.", 0, $e);
+    962▕         }
+    963▕
+
+  1   vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+  2   vendor\laravel\framework\src\Illuminate\Container\Container.php:832
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierCrudTest > it creates a new layup for a supplier  BindingResolutionException   
+  Target class [config] does not exist.
+
+  at vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+    955▕             }
+    956▕         }
+    957▕ 
+    958▕         try {
+  ➜ 959▕             $reflector = new ReflectionClass($concrete);
+    960▕         } catch (ReflectionException $e) {
+    961▕             throw new BindingResolutionException("Target class [$concrete] does not exist.", 0, $e);
+    962▕         }
+    963▕
+
+  1   vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+  2   vendor\laravel\framework\src\Illuminate\Container\Container.php:832
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierCrudTest > it prevents duplicate layup names per supplier  BindingResolutionException   
+  Target class [config] does not exist.
+
+  at vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+    955▕             }
+    956▕         }
+    957▕ 
+    958▕         try {
+  ➜ 959▕             $reflector = new ReflectionClass($concrete);
+    960▕         } catch (ReflectionException $e) {
+    961▕             throw new BindingResolutionException("Target class [$concrete] does not exist.", 0, $e);
+    962▕         }
+    963▕
+
+  1   vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+  2   vendor\laravel\framework\src\Illuminate\Container\Container.php:832
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierCrudTest > it adds a layer correctly with validations  BindingResolutionException   
+  Target class [config] does not exist.
+
+  at vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+    955▕             }
+    956▕         }
+    957▕ 
+    958▕         try {
+  ➜ 959▕             $reflector = new ReflectionClass($concrete);
+    960▕         } catch (ReflectionException $e) {
+    961▕             throw new BindingResolutionException("Target class [$concrete] does not exist.", 0, $e);
+    962▕         }
+    963▕
+
+  1   vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+  2   vendor\laravel\framework\src\Illuminate\Container\Container.php:832
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierImportExportTest > it exports a supplier with nested layups and layers  BindingResolutionException   
+  Target class [config] does not exist.
+
+  at vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+    955▕             }
+    956▕         }
+    957▕ 
+    958▕         try {
+  ➜ 959▕             $reflector = new ReflectionClass($concrete);
+    960▕         } catch (ReflectionException $e) {
+    961▕             throw new BindingResolutionException("Target class [$concrete] does not exist.", 0, $e);
+    962▕         }
+    963▕
+
+  1   vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+  2   vendor\laravel\framework\src\Illuminate\Container\Container.php:832
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierImportExportTest > it successfully imports a new supplier without conflicts  BindingResolutionException   
+  Target class [config] does not exist.
+
+  at vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+    955▕             }
+    956▕         }
+    957▕ 
+    958▕         try {
+  ➜ 959▕             $reflector = new ReflectionClass($concrete);
+    960▕         } catch (ReflectionException $e) {
+    961▕             throw new BindingResolutionException("Target class [$concrete] does not exist.", 0, $e);
+    962▕         }
+    963▕
+
+  1   vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+  2   vendor\laravel\framework\src\Illuminate\Container\Container.php:832
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierImportExportTest > it rejects import when strategy is reject and layup conflicts  BindingResolutionException   
+  Target class [config] does not exist.
+
+  at vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+    955▕             }
+    956▕         }
+    957▕ 
+    958▕         try {
+  ➜ 959▕             $reflector = new ReflectionClass($concrete);
+    960▕         } catch (ReflectionException $e) {
+    961▕             throw new BindingResolutionException("Target class [$concrete] does not exist.", 0, $e);
+    962▕         }
+    963▕
+
+  1   vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+  2   vendor\laravel\framework\src\Illuminate\Container\Container.php:832
+
+  ────────────────────  
+   FAILED  Tests\Feature\SupplierImportExportTest > it correctly applies overwrite strategy on conflicted layer dimensions  BindingResolutionException   
+  Target class [config] does not exist.
+
+  at vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+    955▕             }
+    956▕         }
+    957▕ 
+    958▕         try {
+  ➜ 959▕             $reflector = new ReflectionClass($concrete);
+    960▕         } catch (ReflectionException $e) {
+    961▕             throw new BindingResolutionException("Target class [$concrete] does not exist.", 0, $e);
+    962▕         }
+    963▕
+
+  1   vendor\laravel\framework\src\Illuminate\Container\Container.php:959
+  2   vendor\laravel\framework\src\Illuminate\Container\Container.php:832
+
+
+  Tests:    10 failed, 2 passed (2 assertions)
+  Duration: 1.03s
+

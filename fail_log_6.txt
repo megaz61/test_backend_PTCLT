@@ -1,0 +1,328 @@
+
+   PASS  Tests\Unit\ExampleTest
+  ✓ that true i… 0.01s  
+
+   PASS  Tests\Feature\ExampleTest
+  ✓ the applica… 0.46s  
+
+   FAIL  Tests\Feature\SupplierCrudTest
+  ✓ it can fetc… 2.47s  
+  ✓ it creates…  0.08s  
+  ✓ it prevents… 0.05s  
+  ✓ it creates…  0.05s  
+  ⨯ it prevents… 0.09s  
+  ⨯ it adds a l… 0.06s  
+
+   PASS  Tests\Feature\SupplierImportExportTest
+  ✓ it exports…  0.06s  
+  ✓ it successf… 0.06s  
+  ✓ it rejects…  0.05s  
+  ✓ it correctl… 0.04s  
+  ────────────────────  
+   FAILED  Tests\Fea…   
+  Expected response status code [422] but received 500.
+Failed asserting that 500 is identical to 422.
+
+The following exception occurred during the last request:
+
+PDOException: SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: clt_layups.supplier_id, clt_layups.name in D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php:571
+Stack trace:
+#0 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(571): PDOStatement->execute()
+#1 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(812): Illuminate\Database\Connection->{closure:Illuminate\Database\Connection::statement():560}()
+#2 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#3 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(560): Illuminate\Database\Connection->run()
+#4 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(524): Illuminate\Database\Connection->statement()
+#5 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Query\Processors\Processor.php(32): Illuminate\Database\Connection->insert()
+#6 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Query\Builder.php(3766): Illuminate\Database\Query\Processors\Processor->processInsertGetId()
+#7 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php(2120): Illuminate\Database\Query\Builder->insertGetId()
+#8 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1359): Illuminate\Database\Eloquent\Builder->__call()
+#9 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1324): Illuminate\Database\Eloquent\Model->insertAndSetId()
+#10 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1163): Illuminate\Database\Eloquent\Model->performInsert()
+#11 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(371): Illuminate\Database\Eloquent\Model->save()
+#12 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Support\helpers.php(399): Illuminate\Database\Eloquent\Relations\HasOneOrMany->{closure:Illuminate\Database\Eloquent\Relations\HasOneOrMany::create():368}()
+#13 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(368): tap()
+#14 D:\CODING\CLT-TOolbox Tes\Backend\app\Http\Controllers\CltLayupController.php(19): Illuminate\Database\Eloquent\Relations\HasOneOrMany->create()
+#15 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(47): App\Http\Controllers\CltLayupController->store()
+#16 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Route.php(266): Illuminate\Routing\ControllerDispatcher->dispatch()
+#17 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Route.php(212): Illuminate\Routing\Route->runController()
+#18 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(808): Illuminate\Routing\Route->run()
+#19 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(170): Illuminate\Routing\Router->{closure:Illuminate\Routing\Router::runRouteWithinStack():807}()
+#20 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(51): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():168}()
+#21 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Routing\Middleware\SubstituteBindings->handle()
+#22 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(127): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#23 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(807): Illuminate\Pipeline\Pipeline->then()
+#24 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(786): Illuminate\Routing\Router->runRouteWithinStack()
+#25 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(750): Illuminate\Routing\Router->runRoute()
+#26 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(739): Illuminate\Routing\Router->dispatchToRoute()
+#27 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(201): Illuminate\Routing\Router->dispatch()
+#28 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(170): Illuminate\Foundation\Http\Kernel->{closure:Illuminate\Foundation\Http\Kernel::dispatchToRouter():198}()
+#29 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():168}()
+#30 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle()
+#31 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle()
+#32 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#33 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle()
+#34 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\TrimStrings->handle()
+#35 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#36 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\ValidatePostSize->handle()
+#37 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(110): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#38 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle()
+#39 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(62): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#40 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\HandleCors->handle()
+#41 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#42 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\TrustProxies->handle()
+#43 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#44 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle()
+#45 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(127): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#46 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(176): Illuminate\Pipeline\Pipeline->then()
+#47 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(145): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#48 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle()
+#49 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call()
+#50 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(411): Illuminate\Foundation\Testing\TestCase->json()
+#51 D:\CODING\CLT-TOolbox Tes\Backend\tests\Feature\SupplierCrudTest.php(81): Illuminate\Foundation\Testing\TestCase->postJson()
+#52 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(1667): Tests\Feature\SupplierCrudTest->test_it_prevents_duplicate_layup_names_per_supplier()
+#53 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(519): PHPUnit\Framework\TestCase->runTest()
+#54 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(87): PHPUnit\Framework\TestCase->runBare()
+#55 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(365): PHPUnit\Framework\TestRunner->run()
+#56 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestCase->run()
+#57 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestSuite->run()
+#58 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestSuite->run()
+#59 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#60 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\TextUI\Application.php(211): PHPUnit\TextUI\TestRunner->run()
+#61 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application->run()
+#62 {main}
+
+Next Illuminate\Database\UniqueConstraintViolationException: SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: clt_layups.supplier_id, clt_layups.name (Connection: sqlite, SQL: insert into "clt_layups" ("name", "supplier_id", "updated_at", "created_at") values (Wall Panel, 1, 2026-02-25 12:31:26, 2026-02-25 12:31:26)) in D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php:820
+Stack trace:
+#0 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#1 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(560): Illuminate\Database\Connection->run()
+#2 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(524): Illuminate\Database\Connection->statement()
+#3 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Query\Processors\Processor.php(32): Illuminate\Database\Connection->insert()
+#4 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Query\Builder.php(3766): Illuminate\Database\Query\Processors\Processor->processInsertGetId()
+#5 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php(2120): Illuminate\Database\Query\Builder->insertGetId()
+#6 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1359): Illuminate\Database\Eloquent\Builder->__call()
+#7 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1324): Illuminate\Database\Eloquent\Model->insertAndSetId()
+#8 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1163): Illuminate\Database\Eloquent\Model->performInsert()
+#9 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(371): Illuminate\Database\Eloquent\Model->save()
+#10 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Support\helpers.php(399): Illuminate\Database\Eloquent\Relations\HasOneOrMany->{closure:Illuminate\Database\Eloquent\Relations\HasOneOrMany::create():368}()
+#11 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(368): tap()
+#12 D:\CODING\CLT-TOolbox Tes\Backend\app\Http\Controllers\CltLayupController.php(19): Illuminate\Database\Eloquent\Relations\HasOneOrMany->create()
+#13 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(47): App\Http\Controllers\CltLayupController->store()
+#14 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Route.php(266): Illuminate\Routing\ControllerDispatcher->dispatch()
+#15 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Route.php(212): Illuminate\Routing\Route->runController()
+#16 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(808): Illuminate\Routing\Route->run()
+#17 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(170): Illuminate\Routing\Router->{closure:Illuminate\Routing\Router::runRouteWithinStack():807}()
+#18 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(51): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():168}()
+#19 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Routing\Middleware\SubstituteBindings->handle()
+#20 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(127): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#21 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(807): Illuminate\Pipeline\Pipeline->then()
+#22 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(786): Illuminate\Routing\Router->runRouteWithinStack()
+#23 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(750): Illuminate\Routing\Router->runRoute()
+#24 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(739): Illuminate\Routing\Router->dispatchToRoute()
+#25 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(201): Illuminate\Routing\Router->dispatch()
+#26 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(170): Illuminate\Foundation\Http\Kernel->{closure:Illuminate\Foundation\Http\Kernel::dispatchToRouter():198}()
+#27 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():168}()
+#28 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle()
+#29 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle()
+#30 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#31 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle()
+#32 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\TrimStrings->handle()
+#33 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#34 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\ValidatePostSize->handle()
+#35 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(110): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#36 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle()
+#37 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(62): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#38 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\HandleCors->handle()
+#39 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#40 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\TrustProxies->handle()
+#41 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#42 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle()
+#43 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(127): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#44 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(176): Illuminate\Pipeline\Pipeline->then()
+#45 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(145): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#46 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle()
+#47 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call()
+#48 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(411): Illuminate\Foundation\Testing\TestCase->json()
+#49 D:\CODING\CLT-TOolbox Tes\Backend\tests\Feature\SupplierCrudTest.php(81): Illuminate\Foundation\Testing\TestCase->postJson()
+#50 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(1667): Tests\Feature\SupplierCrudTest->test_it_prevents_duplicate_layup_names_per_supplier()
+#51 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(519): PHPUnit\Framework\TestCase->runTest()
+#52 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(87): PHPUnit\Framework\TestCase->runBare()
+#53 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(365): PHPUnit\Framework\TestRunner->run()
+#54 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestCase->run()
+#55 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestSuite->run()
+#56 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestSuite->run()
+#57 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#58 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\TextUI\Application.php(211): PHPUnit\TextUI\TestRunner->run()
+#59 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application->run()
+#60 {main}
+
+----------------------------------------------------------------------------------
+
+SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: clt_layups.supplier_id, clt_layups.name (Connection: sqlite, SQL: insert into "clt_layups" ("name", "supplier_id", "updated_at", "created_at") values (Wall Panel, 1, 2026-02-25 12:31:26, 2026-02-25 12:31:26))
+
+  at tests\Feature\SupplierCrudTest.php:85
+     81▕         $response = $this->postJson("/api/suppliers/{$supplier->id}/layups", [
+     82▕             'name' => 'Wall Panel'
+     83▕         ]);
+     84▕         
+  ➜  85▕         $response->assertStatus(422)
+     86▕                  ->assertJsonValidationErrors('name');
+     87▕ 
+     88▕         // But another supplier can have it
+     89▕         $supplier2 = Supplier::factory()->create();
+
+  ────────────────────  
+   FAILED  Tests\Fea…   
+  Expected response status code [422] but received 500.
+Failed asserting that 500 is identical to 422.
+
+The following exception occurred during the last request:
+
+PDOException: SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: clt_layers.layup_id, clt_layers.layer_order in D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php:571
+Stack trace:
+#0 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(571): PDOStatement->execute()
+#1 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(812): Illuminate\Database\Connection->{closure:Illuminate\Database\Connection::statement():560}()
+#2 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#3 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(560): Illuminate\Database\Connection->run()
+#4 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(524): Illuminate\Database\Connection->statement()
+#5 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Query\Processors\Processor.php(32): Illuminate\Database\Connection->insert()
+#6 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Query\Builder.php(3766): Illuminate\Database\Query\Processors\Processor->processInsertGetId()
+#7 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php(2120): Illuminate\Database\Query\Builder->insertGetId()
+#8 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1359): Illuminate\Database\Eloquent\Builder->__call()
+#9 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1324): Illuminate\Database\Eloquent\Model->insertAndSetId()
+#10 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1163): Illuminate\Database\Eloquent\Model->performInsert()
+#11 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(371): Illuminate\Database\Eloquent\Model->save()
+#12 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Support\helpers.php(399): Illuminate\Database\Eloquent\Relations\HasOneOrMany->{closure:Illuminate\Database\Eloquent\Relations\HasOneOrMany::create():368}()
+#13 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(368): tap()
+#14 D:\CODING\CLT-TOolbox Tes\Backend\app\Http\Controllers\CltLayerController.php(20): Illuminate\Database\Eloquent\Relations\HasOneOrMany->create()
+#15 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(47): App\Http\Controllers\CltLayerController->store()
+#16 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Route.php(266): Illuminate\Routing\ControllerDispatcher->dispatch()
+#17 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Route.php(212): Illuminate\Routing\Route->runController()
+#18 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(808): Illuminate\Routing\Route->run()
+#19 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(170): Illuminate\Routing\Router->{closure:Illuminate\Routing\Router::runRouteWithinStack():807}()
+#20 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(51): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():168}()
+#21 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Routing\Middleware\SubstituteBindings->handle()
+#22 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(127): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#23 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(807): Illuminate\Pipeline\Pipeline->then()
+#24 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(786): Illuminate\Routing\Router->runRouteWithinStack()
+#25 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(750): Illuminate\Routing\Router->runRoute()
+#26 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(739): Illuminate\Routing\Router->dispatchToRoute()
+#27 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(201): Illuminate\Routing\Router->dispatch()
+#28 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(170): Illuminate\Foundation\Http\Kernel->{closure:Illuminate\Foundation\Http\Kernel::dispatchToRouter():198}()
+#29 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():168}()
+#30 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle()
+#31 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle()
+#32 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#33 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle()
+#34 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\TrimStrings->handle()
+#35 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#36 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\ValidatePostSize->handle()
+#37 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(110): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#38 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle()
+#39 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(62): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#40 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\HandleCors->handle()
+#41 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#42 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\TrustProxies->handle()
+#43 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#44 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle()
+#45 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(127): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#46 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(176): Illuminate\Pipeline\Pipeline->then()
+#47 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(145): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#48 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle()
+#49 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call()
+#50 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(411): Illuminate\Foundation\Testing\TestCase->json()
+#51 D:\CODING\CLT-TOolbox Tes\Backend\tests\Feature\SupplierCrudTest.php(116): Illuminate\Foundation\Testing\TestCase->postJson()
+#52 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(1667): Tests\Feature\SupplierCrudTest->test_it_adds_a_layer_correctly_with_validations()
+#53 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(519): PHPUnit\Framework\TestCase->runTest()
+#54 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(87): PHPUnit\Framework\TestCase->runBare()
+#55 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(365): PHPUnit\Framework\TestRunner->run()
+#56 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestCase->run()
+#57 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestSuite->run()
+#58 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestSuite->run()
+#59 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#60 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\TextUI\Application.php(211): PHPUnit\TextUI\TestRunner->run()
+#61 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application->run()
+#62 {main}
+
+Next Illuminate\Database\UniqueConstraintViolationException: SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: clt_layers.layup_id, clt_layers.layer_order (Connection: sqlite, SQL: insert into "clt_layers" ("layer_order", "thickness", "width", "angle", "layup_id", "updated_at", "created_at") values (1, 20, 100, 0, 1, 2026-02-25 12:31:26, 2026-02-25 12:31:26)) in D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php:820
+Stack trace:
+#0 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(779): Illuminate\Database\Connection->runQueryCallback()
+#1 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(560): Illuminate\Database\Connection->run()
+#2 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Connection.php(524): Illuminate\Database\Connection->statement()
+#3 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Query\Processors\Processor.php(32): Illuminate\Database\Connection->insert()
+#4 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Query\Builder.php(3766): Illuminate\Database\Query\Processors\Processor->processInsertGetId()
+#5 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Builder.php(2120): Illuminate\Database\Query\Builder->insertGetId()
+#6 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1359): Illuminate\Database\Eloquent\Builder->__call()
+#7 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1324): Illuminate\Database\Eloquent\Model->insertAndSetId()
+#8 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Model.php(1163): Illuminate\Database\Eloquent\Model->performInsert()
+#9 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(371): Illuminate\Database\Eloquent\Model->save()
+#10 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Support\helpers.php(399): Illuminate\Database\Eloquent\Relations\HasOneOrMany->{closure:Illuminate\Database\Eloquent\Relations\HasOneOrMany::create():368}()
+#11 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Database\Eloquent\Relations\HasOneOrMany.php(368): tap()
+#12 D:\CODING\CLT-TOolbox Tes\Backend\app\Http\Controllers\CltLayerController.php(20): Illuminate\Database\Eloquent\Relations\HasOneOrMany->create()
+#13 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(47): App\Http\Controllers\CltLayerController->store()
+#14 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Route.php(266): Illuminate\Routing\ControllerDispatcher->dispatch()
+#15 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Route.php(212): Illuminate\Routing\Route->runController()
+#16 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(808): Illuminate\Routing\Route->run()
+#17 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(170): Illuminate\Routing\Router->{closure:Illuminate\Routing\Router::runRouteWithinStack():807}()
+#18 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(51): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():168}()
+#19 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Routing\Middleware\SubstituteBindings->handle()
+#20 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(127): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#21 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(807): Illuminate\Pipeline\Pipeline->then()
+#22 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(786): Illuminate\Routing\Router->runRouteWithinStack()
+#23 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(750): Illuminate\Routing\Router->runRoute()
+#24 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(739): Illuminate\Routing\Router->dispatchToRoute()
+#25 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(201): Illuminate\Routing\Router->dispatch()
+#26 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(170): Illuminate\Foundation\Http\Kernel->{closure:Illuminate\Foundation\Http\Kernel::dispatchToRouter():198}()
+#27 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():168}()
+#28 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle()
+#29 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle()
+#30 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#31 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle()
+#32 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\TrimStrings->handle()
+#33 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#34 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\ValidatePostSize->handle()
+#35 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(110): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#36 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle()
+#37 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(62): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#38 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\HandleCors->handle()
+#39 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#40 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Http\Middleware\TrustProxies->handle()
+#41 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#42 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(209): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle()
+#43 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(127): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():184}:185}()
+#44 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(176): Illuminate\Pipeline\Pipeline->then()
+#45 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(145): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter()
+#46 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle()
+#47 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call()
+#48 D:\CODING\CLT-TOolbox Tes\Backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(411): Illuminate\Foundation\Testing\TestCase->json()
+#49 D:\CODING\CLT-TOolbox Tes\Backend\tests\Feature\SupplierCrudTest.php(116): Illuminate\Foundation\Testing\TestCase->postJson()
+#50 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(1667): Tests\Feature\SupplierCrudTest->test_it_adds_a_layer_correctly_with_validations()
+#51 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(519): PHPUnit\Framework\TestCase->runTest()
+#52 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(87): PHPUnit\Framework\TestCase->runBare()
+#53 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(365): PHPUnit\Framework\TestRunner->run()
+#54 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestCase->run()
+#55 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestSuite->run()
+#56 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(369): PHPUnit\Framework\TestSuite->run()
+#57 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#58 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\src\TextUI\Application.php(211): PHPUnit\TextUI\TestRunner->run()
+#59 D:\CODING\CLT-TOolbox Tes\Backend\vendor\phpunit\phpunit\phpunit(104): PHPUnit\TextUI\Application->run()
+#60 {main}
+
+----------------------------------------------------------------------------------
+
+SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: clt_layers.layup_id, clt_layers.layer_order (Connection: sqlite, SQL: insert into "clt_layers" ("layer_order", "thickness", "width", "angle", "layup_id", "updated_at", "created_at") values (1, 20, 100, 0, 1, 2026-02-25 12:31:26, 2026-02-25 12:31:26))
+
+  at tests\Feature\SupplierCrudTest.php:123
+    119▕             'width' => 100,
+    120▕             'angle' => 0
+    121▕         ]);
+    122▕         
+  ➜ 123▕         $response2->assertStatus(422)
+    124▕                   ->assertJsonValidationErrors('layer_order');
+    125▕     }
+    126▕ }
+    127▕
+
+
+  Tests:    2 failed, 10 passed (29 assertions)
+  Duration: 3.84s
+
